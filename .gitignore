@@ -1,0 +1,19 @@
+# OS / editor
+*.swp
+*~
+.DS_Store
+
+# AI tooling
+.claude/
+.codex/
+.serena/
+.mcp.json
+opencode.json
+.ai-factory.json
+.ai-factory/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+
+# Internal process docs (not for public release)
+docs/superpowers/
